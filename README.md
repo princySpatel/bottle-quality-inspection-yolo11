@@ -67,4 +67,8 @@ The app lists every `best.pt` it finds under `runs/`. The final model is include
 - One training run per setting; optimizers were not individually tuned.
 - Tracking can still give one bottle two IDs, which would double count it.
 
+## Screenshot
+
+![Streamlit inspection interface](Screenshot1.png)
+![Streamlit inspection interface](Screenshot2.png)
 
