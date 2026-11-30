@@ -1,0 +1,8 @@
+path: D:/sem 5/deep learning/bottle_inspection/dataset
+train: train/images
+val: valid/images
+test: test/images
+nc: 2
+names:
+- deformed_bottle
+- good_bottle
