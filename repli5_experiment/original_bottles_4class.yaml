@@ -1,0 +1,10 @@
+path: D:\nirma year 1\sem 5\deep learning\bottle_inspection\dataset
+train: train/images
+val: valid/images
+test: test/images
+nc: 4
+names:
+- deformed_bottle
+- good_bottle
+- scratch
+- stain
